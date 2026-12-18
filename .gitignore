@@ -1,0 +1,9 @@
+# Hanya program yang masuk repo: semua yang lain diabaikan
+*
+!.gitignore
+!*.py
+!README.md
+!requirements.txt
+!models/
+!models/buah_seg.pt
+!models/yolo11n-seg.pt
